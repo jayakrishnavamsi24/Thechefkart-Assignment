@@ -1,0 +1,362 @@
+[
+  {
+    "categoryId": 1,
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Crispy golden paneer cubes marinated in spices and herbs",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "APPETIZER",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 1,
+    "name": "Paneer Tikka"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "STARTER",
+    "type": "NON_VEG",
+    "description": "Tender chicken pieces marinated in yogurt and spices, grilled to perfection",
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "APPETIZER",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 2,
+    "name": "Chicken Tikka"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Crispy fried cauliflower tossed in spicy Manchurian sauce",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=300",
+    "category": {
+      "id": 2,
+      "name": "Chinese",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/chinese.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "APPETIZER",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 3,
+    "name": "Gobi Manchurian"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Crispy potato fingers with herbs and spices",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=300",
+    "category": {
+      "id": 3,
+      "name": "Continental",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/continental.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "APPETIZER",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 4,
+    "name": "French Fries"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes",
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 5,
+    "name": "Kadhai Paneer"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "description": "Tender chicken pieces cooked in rich butter tomato gravy",
+    "image": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 6,
+    "name": "Butter Chicken"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Mixed vegetables cooked in creamy tomato and cashew gravy",
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 7,
+    "name": "Mix Veg Curry"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Black lentils slow-cooked with butter and cream",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 8,
+    "name": "Dal Makhni"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "description": "Chicken marinated in yogurt and spices, cooked in clay oven",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 9,
+    "name": "Tandoori Chicken"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Fresh green peas and cottage cheese in spiced gravy",
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 10,
+    "name": "Matar Paneer"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Soft cottage cheese balls soaked in sugar syrup",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=300",
+    "category": {
+      "id": 4,
+      "name": "Indian Sweets",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/sweets.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SWEET",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 11,
+    "name": "Rasgulla"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Traditional rice pudding with cardamom and nuts",
+    "image": "https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=300",
+    "category": {
+      "id": 4,
+      "name": "Indian Sweets",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/sweets.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SWEET",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 12,
+    "name": "Kheer"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Soft spongy cottage cheese balls in sweetened milk",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=300",
+    "category": {
+      "id": 4,
+      "name": "Indian Sweets",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/sweets.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SWEET",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 13,
+    "name": "Rasmalai"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Creamy frozen dessert with cardamom and pistachios",
+    "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?w=300",
+    "category": {
+      "id": 4,
+      "name": "Indian Sweets",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/sweets.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SWEET",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 14,
+    "name": "Kulfi"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Fresh mixed vegetables with spices and lemon",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300",
+    "category": {
+      "id": 5,
+      "name": "Salads",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/salads.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SALAD",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 15,
+    "name": "Mixed Salad"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Crispy fried potato cubes seasoned with spices",
+    "image": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?w=300",
+    "category": {
+      "id": 6,
+      "name": "Snacks",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/snacks.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SIDE",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 16,
+    "name": "Aloo Fry"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Crispy gram flour fritters with vegetables",
+    "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=300",
+    "category": {
+      "id": 6,
+      "name": "Snacks",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/snacks.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SIDE",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 17,
+    "name": "Mixed Pakoda"
+  },
+  {
+    "categoryId": 1,
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Spiced cabbage curry with traditional flavors",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=300",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SIDE",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "",
+    "nameBn": "",
+    "id": 18,
+    "name": "Cabbage Sabzi"
+  }
+]

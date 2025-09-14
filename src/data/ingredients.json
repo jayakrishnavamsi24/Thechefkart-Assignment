@@ -1,0 +1,274 @@
+{
+  "1": {
+    "dishId": 1,
+    "dishName": "Paneer Tikka",
+    "description": "Crispy golden paneer cubes marinated in spices and herbs",
+    "ingredients": [
+      {"name": "Paneer", "quantity": "250g"},
+      {"name": "Yogurt", "quantity": "1/2 cup"},
+      {"name": "Ginger-Garlic Paste", "quantity": "1 tbsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Turmeric Powder", "quantity": "1/2 tsp"},
+      {"name": "Garam Masala", "quantity": "1 tsp"},
+      {"name": "Oil", "quantity": "2 tbsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "2": {
+    "dishId": 2,
+    "dishName": "Chicken Tikka",
+    "description": "Tender chicken pieces marinated in yogurt and spices, grilled to perfection",
+    "ingredients": [
+      {"name": "Chicken", "quantity": "500g"},
+      {"name": "Yogurt", "quantity": "1 cup"},
+      {"name": "Ginger-Garlic Paste", "quantity": "2 tbsp"},
+      {"name": "Red Chili Powder", "quantity": "2 tsp"},
+      {"name": "Turmeric Powder", "quantity": "1 tsp"},
+      {"name": "Garam Masala", "quantity": "1 tsp"},
+      {"name": "Lemon Juice", "quantity": "2 tbsp"},
+      {"name": "Oil", "quantity": "2 tbsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "3": {
+    "dishId": 3,
+    "dishName": "Gobi Manchurian",
+    "description": "Crispy fried cauliflower tossed in spicy Manchurian sauce",
+    "ingredients": [
+      {"name": "Cauliflower", "quantity": "1 medium"},
+      {"name": "All Purpose Flour", "quantity": "1/2 cup"},
+      {"name": "Cornstarch", "quantity": "2 tbsp"},
+      {"name": "Soy Sauce", "quantity": "3 tbsp"},
+      {"name": "Tomato Sauce", "quantity": "2 tbsp"},
+      {"name": "Chili Sauce", "quantity": "1 tbsp"},
+      {"name": "Ginger-Garlic Paste", "quantity": "1 tbsp"},
+      {"name": "Oil for frying", "quantity": "As needed"},
+      {"name": "Spring Onions", "quantity": "2-3 stalks"}
+    ]
+  },
+  "4": {
+    "dishId": 4,
+    "dishName": "French Fries",
+    "description": "Crispy potato fingers with herbs and spices",
+    "ingredients": [
+      {"name": "Potatoes", "quantity": "4 large"},
+      {"name": "Salt", "quantity": "1 tsp"},
+      {"name": "Black Pepper", "quantity": "1/2 tsp"},
+      {"name": "Dried Herbs", "quantity": "1 tsp"},
+      {"name": "Oil for frying", "quantity": "As needed"}
+    ]
+  },
+  "5": {
+    "dishId": 5,
+    "dishName": "Kadhai Paneer",
+    "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes",
+    "ingredients": [
+      {"name": "Paneer", "quantity": "250g"},
+      {"name": "Onions", "quantity": "2 large"},
+      {"name": "Capsicum", "quantity": "1 large"},
+      {"name": "Tomatoes", "quantity": "2 medium"},
+      {"name": "Ginger-Garlic Paste", "quantity": "1 tbsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Coriander Powder", "quantity": "1 tsp"},
+      {"name": "Garam Masala", "quantity": "1/2 tsp"},
+      {"name": "Oil", "quantity": "3 tbsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "6": {
+    "dishId": 6,
+    "dishName": "Butter Chicken",
+    "description": "Tender chicken pieces cooked in rich butter tomato gravy",
+    "ingredients": [
+      {"name": "Chicken", "quantity": "500g"},
+      {"name": "Butter", "quantity": "4 tbsp"},
+      {"name": "Tomatoes", "quantity": "4 large"},
+      {"name": "Heavy Cream", "quantity": "1/2 cup"},
+      {"name": "Ginger-Garlic Paste", "quantity": "2 tbsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Garam Masala", "quantity": "1 tsp"},
+      {"name": "Kasuri Methi", "quantity": "1 tsp"},
+      {"name": "Sugar", "quantity": "1 tsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "7": {
+    "dishId": 7,
+    "dishName": "Mix Veg Curry",
+    "description": "Mixed vegetables cooked in creamy tomato and cashew gravy",
+    "ingredients": [
+      {"name": "Mixed Vegetables", "quantity": "500g"},
+      {"name": "Tomatoes", "quantity": "3 medium"},
+      {"name": "Cashews", "quantity": "1/4 cup"},
+      {"name": "Onions", "quantity": "2 medium"},
+      {"name": "Ginger-Garlic Paste", "quantity": "1 tbsp"},
+      {"name": "Turmeric Powder", "quantity": "1/2 tsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Garam Masala", "quantity": "1 tsp"},
+      {"name": "Cream", "quantity": "2 tbsp"},
+      {"name": "Oil", "quantity": "2 tbsp"}
+    ]
+  },
+  "8": {
+    "dishId": 8,
+    "dishName": "Dal Makhni",
+    "description": "Black lentils slow-cooked with butter and cream",
+    "ingredients": [
+      {"name": "Black Urad Dal", "quantity": "1 cup"},
+      {"name": "Rajma", "quantity": "1/4 cup"},
+      {"name": "Butter", "quantity": "3 tbsp"},
+      {"name": "Heavy Cream", "quantity": "1/4 cup"},
+      {"name": "Tomatoes", "quantity": "2 medium"},
+      {"name": "Ginger-Garlic Paste", "quantity": "1 tbsp"},
+      {"name": "Red Chili Powder", "quantity": "1/2 tsp"},
+      {"name": "Garam Masala", "quantity": "1/2 tsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "9": {
+    "dishId": 9,
+    "dishName": "Tandoori Chicken",
+    "description": "Chicken marinated in yogurt and spices, cooked in clay oven",
+    "ingredients": [
+      {"name": "Whole Chicken", "quantity": "1 kg"},
+      {"name": "Yogurt", "quantity": "1 cup"},
+      {"name": "Ginger-Garlic Paste", "quantity": "3 tbsp"},
+      {"name": "Tandoori Masala", "quantity": "2 tbsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Turmeric Powder", "quantity": "1/2 tsp"},
+      {"name": "Lemon Juice", "quantity": "3 tbsp"},
+      {"name": "Oil", "quantity": "2 tbsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "10": {
+    "dishId": 10,
+    "dishName": "Matar Paneer",
+    "description": "Fresh green peas and cottage cheese in spiced gravy",
+    "ingredients": [
+      {"name": "Paneer", "quantity": "250g"},
+      {"name": "Green Peas", "quantity": "1 cup"},
+      {"name": "Tomatoes", "quantity": "3 medium"},
+      {"name": "Onions", "quantity": "2 medium"},
+      {"name": "Ginger-Garlic Paste", "quantity": "1 tbsp"},
+      {"name": "Turmeric Powder", "quantity": "1/2 tsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Garam Masala", "quantity": "1 tsp"},
+      {"name": "Oil", "quantity": "2 tbsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "11": {
+    "dishId": 11,
+    "dishName": "Rasgulla",
+    "description": "Soft cottage cheese balls soaked in sugar syrup",
+    "ingredients": [
+      {"name": "Full Fat Milk", "quantity": "1 liter"},
+      {"name": "Lemon Juice", "quantity": "3 tbsp"},
+      {"name": "Sugar", "quantity": "1 cup"},
+      {"name": "Water", "quantity": "4 cups"},
+      {"name": "Cardamom Powder", "quantity": "1/2 tsp"}
+    ]
+  },
+  "12": {
+    "dishId": 12,
+    "dishName": "Kheer",
+    "description": "Traditional rice pudding with cardamom and nuts",
+    "ingredients": [
+      {"name": "Basmati Rice", "quantity": "1/2 cup"},
+      {"name": "Full Fat Milk", "quantity": "1 liter"},
+      {"name": "Sugar", "quantity": "1/2 cup"},
+      {"name": "Cardamom Powder", "quantity": "1/2 tsp"},
+      {"name": "Almonds", "quantity": "10-12"},
+      {"name": "Pistachios", "quantity": "8-10"},
+      {"name": "Raisins", "quantity": "2 tbsp"}
+    ]
+  },
+  "13": {
+    "dishId": 13,
+    "dishName": "Rasmalai",
+    "description": "Soft spongy cottage cheese balls in sweetened milk",
+    "ingredients": [
+      {"name": "Full Fat Milk", "quantity": "1.5 liters"},
+      {"name": "Lemon Juice", "quantity": "4 tbsp"},
+      {"name": "Sugar", "quantity": "3/4 cup"},
+      {"name": "Cardamom Powder", "quantity": "1/2 tsp"},
+      {"name": "Pistachios", "quantity": "10-12"},
+      {"name": "Saffron", "quantity": "A pinch"}
+    ]
+  },
+  "14": {
+    "dishId": 14,
+    "dishName": "Kulfi",
+    "description": "Creamy frozen dessert with cardamom and pistachios",
+    "ingredients": [
+      {"name": "Full Fat Milk", "quantity": "1 liter"},
+      {"name": "Sugar", "quantity": "1/2 cup"},
+      {"name": "Cardamom Powder", "quantity": "1/2 tsp"},
+      {"name": "Pistachios", "quantity": "1/4 cup"},
+      {"name": "Almonds", "quantity": "1/4 cup"},
+      {"name": "Khoya", "quantity": "1/4 cup"}
+    ]
+  },
+  "15": {
+    "dishId": 15,
+    "dishName": "Mixed Salad",
+    "description": "Fresh mixed vegetables with spices and lemon",
+    "ingredients": [
+      {"name": "Cucumber", "quantity": "2 medium"},
+      {"name": "Tomatoes", "quantity": "2 medium"},
+      {"name": "Onions", "quantity": "1 medium"},
+      {"name": "Carrots", "quantity": "2 medium"},
+      {"name": "Lemon Juice", "quantity": "2 tbsp"},
+      {"name": "Chat Masala", "quantity": "1 tsp"},
+      {"name": "Black Salt", "quantity": "1/2 tsp"},
+      {"name": "Coriander Leaves", "quantity": "2 tbsp"}
+    ]
+  },
+  "16": {
+    "dishId": 16,
+    "dishName": "Aloo Fry",
+    "description": "Crispy fried potato cubes seasoned with spices",
+    "ingredients": [
+      {"name": "Potatoes", "quantity": "4 medium"},
+      {"name": "Turmeric Powder", "quantity": "1/2 tsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Coriander Powder", "quantity": "1 tsp"},
+      {"name": "Cumin Seeds", "quantity": "1 tsp"},
+      {"name": "Oil", "quantity": "3 tbsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "17": {
+    "dishId": 17,
+    "dishName": "Mixed Pakoda",
+    "description": "Crispy gram flour fritters with vegetables",
+    "ingredients": [
+      {"name": "Gram Flour", "quantity": "1 cup"},
+      {"name": "Mixed Vegetables", "quantity": "1 cup"},
+      {"name": "Onions", "quantity": "1 medium"},
+      {"name": "Green Chilies", "quantity": "2-3"},
+      {"name": "Ginger", "quantity": "1 inch piece"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Turmeric Powder", "quantity": "1/2 tsp"},
+      {"name": "Oil for frying", "quantity": "As needed"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  },
+  "18": {
+    "dishId": 18,
+    "dishName": "Cabbage Sabzi",
+    "description": "Spiced cabbage curry with traditional flavors",
+    "ingredients": [
+      {"name": "Cabbage", "quantity": "1 medium"},
+      {"name": "Onions", "quantity": "2 medium"},
+      {"name": "Tomatoes", "quantity": "2 medium"},
+      {"name": "Ginger-Garlic Paste", "quantity": "1 tbsp"},
+      {"name": "Turmeric Powder", "quantity": "1/2 tsp"},
+      {"name": "Red Chili Powder", "quantity": "1 tsp"},
+      {"name": "Cumin Seeds", "quantity": "1 tsp"},
+      {"name": "Oil", "quantity": "2 tbsp"},
+      {"name": "Salt", "quantity": "To taste"}
+    ]
+  }
+}

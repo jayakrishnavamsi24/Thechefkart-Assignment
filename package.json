@@ -1,6 +1,9 @@
 {
   "name": "party-menu-app",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "React.js Party Menu Selection App - ChefKart Frontend Assignment 2025",
+  "author": "GitHub Copilot",
+  "keywords": ["react", "javascript", "frontend", "mobile-responsive", "assignment", "chefkart", "menu-app"],
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
@@ -9,6 +12,7 @@
     "@testing-library/user-event": "^13.5.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1",
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
